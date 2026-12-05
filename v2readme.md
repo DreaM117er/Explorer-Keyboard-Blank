@@ -33,7 +33,7 @@ v1 的產生是有經過思考的成果，但我經過學習電路學，正式�
 |-|`Choc v1`|&#9989;|&#9989;|
 |-|`Choc v2`|&#9989;|&#9989;|
 |-|`GLP1.0-2.0`|&#9989;|&#10060;|
-|-|`GLP3.0`|&#10060;|&#9989;||
+|-|`GLP3.0`|&#10060;|&#9989;|
 
 我覺得不用寫太多說明大家都可以理解升級的內容是什麼，會放棄`GLP1.0-2.0`矮軸也是因爲`3.0`的腳位跟MX軸相同，所以我想都沒想就決定要改腳位。
 
@@ -57,7 +57,7 @@ v1 的產生是有經過思考的成果，但我經過學習電路學，正式�
 |--|--|--|--|
 |![](pic/info2/blank-56-lp-ec.png)|![](pic/info2/blank-56-mx-ec.png)|![](pic/info2/blank-55-lp-ec.png)|![](pic/info2/blank-55-mx-ec.png)|
 |![](pic/info2/blank-56-lp-tp1.png)|![](pic/info2/blank-56-mx-tp1.png)|![](pic/info2/blank-55-lp-tp1.png)|![](pic/info2/blank-55-mx-tp1.png)|
-|![](pic/info2/blank-56-lp-tp2.png)|![](pic/info2/blank-56-mx-tp2.png)|![](pic/info2/blank-55-lp-tp2.png)|![](pic/info2/blank-55-mx-tp2.png)
+|![](pic/info2/blank-56-lp-tp2.png)|![](pic/info2/blank-56-mx-tp2.png)|![](pic/info2/blank-55-lp-tp2.png)|![](pic/info2/blank-55-mx-tp2.png)|
 
 > 以下表格跟 v1 的說明一樣，爲組裝**單邊**鍵盤的材料數量。
 
