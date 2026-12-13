@@ -24,9 +24,9 @@
       "lockedItems": false,
       "otherItems": false,
       "pads": false,
-      "text": false,
+      "text": true,
       "tracks": false,
-      "vias": true,
+      "vias": false,
       "zones": false
     },
     "visible_items": [
@@ -49,7 +49,7 @@
       "conflict_shadows",
       "shapes"
     ],
-    "visible_layers": "00000000_00000000_00aaaa80_aaa0aaaf",
+    "visible_layers": "00000000_00000000_00aa0000_aa00aaaf",
     "zone_display_mode": 0
   },
   "git": {
