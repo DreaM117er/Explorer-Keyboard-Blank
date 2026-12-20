@@ -4657,8 +4657,8 @@
 	)
 	(text_box "Module for Battery Check"
 		(exclude_from_sim no)
-		(at 199.39 13.97 0)
-		(size 44.45 30.48)
+		(at 199.39 44.45 0)
+		(size 44.45 -30.48)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -4768,6 +4768,12 @@
 		(uuid "023da3d7-cd1b-4e67-9585-8e3e2c25d8bf")
 	)
 	(junction
+		(at 78.74 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "05de08d5-b43b-42cc-95ee-7c8fafc97a97")
+	)
+	(junction
 		(at 63.5 70.485)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4792,13 +4798,7 @@
 		(uuid "22ee923f-908a-4f1d-a844-6f61227d4f30")
 	)
 	(junction
-		(at 53.34 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "24f26de5-757e-4761-9356-4f8f7d64ca38")
-	)
-	(junction
-		(at 88.9 81.915)
+		(at 88.9 93.345)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2790f723-12a9-4eb7-8a38-3652971ed832")
@@ -4810,7 +4810,7 @@
 		(uuid "33fb9f85-3eee-4d54-aa8f-6aeaceed8b6b")
 	)
 	(junction
-		(at 38.1 81.915)
+		(at 38.1 93.345)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3673501b-9d95-4d03-be20-2cc829146cae")
@@ -4822,7 +4822,7 @@
 		(uuid "385895b6-7812-4166-bebe-bf46cc9a7946")
 	)
 	(junction
-		(at 76.2 81.915)
+		(at 76.2 93.345)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "39ce029f-c33d-4500-ae68-ec358db88866")
@@ -4840,10 +4840,10 @@
 		(uuid "3f8acaa8-c55c-4f03-a151-7fd51c8323ed")
 	)
 	(junction
-		(at 78.74 74.93)
+		(at 91.44 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "45fb753a-a9a0-43c5-84c6-444f87894fac")
+		(uuid "45ec3b1c-9c1b-470d-b2e8-66ef85bf64ce")
 	)
 	(junction
 		(at 175.26 114.3)
@@ -4864,13 +4864,13 @@
 		(uuid "4bc8e3d7-9b18-4bc5-8058-bad287e4901c")
 	)
 	(junction
-		(at 38.1 93.98)
+		(at 38.1 81.915)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4f46cc19-a37a-4b60-bc4e-a13fc6e374f0")
 	)
 	(junction
-		(at 63.5 93.98)
+		(at 63.5 81.915)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "566fd3b3-0de5-4cb8-aba8-8624fc9d2ad4")
@@ -4880,12 +4880,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5a5272bb-8968-43fe-87b1-088458e23318")
-	)
-	(junction
-		(at 91.44 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5c1567c8-3944-4241-a67f-d62b969e266d")
 	)
 	(junction
 		(at 142.24 111.76)
@@ -4948,6 +4942,12 @@
 		(uuid "83504829-934d-4102-b714-ddced9b0f7f9")
 	)
 	(junction
+		(at 40.64 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "87208543-b00e-4edf-8d6f-cffeb1933dee")
+	)
+	(junction
 		(at 40.64 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4990,16 +4990,16 @@
 		(uuid "a18c4be0-80af-4e5a-8be7-d670f268d93f")
 	)
 	(junction
+		(at 27.94 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a5c2c821-baa9-4cd3-8da4-4a96a47402d2")
+	)
+	(junction
 		(at 137.16 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ac2fb24d-4053-4cb6-98cc-062434e55199")
-	)
-	(junction
-		(at 40.64 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b1614838-0570-43b1-8a98-b4940ab49b18")
 	)
 	(junction
 		(at 38.1 47.625)
@@ -5008,7 +5008,7 @@
 		(uuid "b7662649-bd29-4b11-83d3-b5db401dfd68")
 	)
 	(junction
-		(at 76.2 93.98)
+		(at 76.2 81.915)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b8c2863f-e2a4-40fc-b864-6b25268cc982")
@@ -5024,6 +5024,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c34b678c-3456-4131-924a-682c096bd890")
+	)
+	(junction
+		(at 53.34 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c4906d9c-1d60-40be-84b2-3a557cd6849c")
 	)
 	(junction
 		(at 190.5 41.91)
@@ -5056,13 +5062,7 @@
 		(uuid "d1a6cc64-f68d-464e-b205-c12f2fdb01e9")
 	)
 	(junction
-		(at 66.04 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d1fea6a7-5265-49f4-88da-5ee665568900")
-	)
-	(junction
-		(at 63.5 81.915)
+		(at 63.5 93.345)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d99e2656-43d3-4904-9bd6-db94610ab878")
@@ -5104,7 +5104,7 @@
 		(uuid "e3c2de50-bc5c-425f-83ca-d53a2187a677")
 	)
 	(junction
-		(at 88.9 93.98)
+		(at 88.9 81.915)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e5a85db8-9b54-4bf5-a73e-5264a3ef0148")
@@ -5122,28 +5122,28 @@
 		(uuid "ef86f253-ff16-4969-8c5e-043a497de6d9")
 	)
 	(junction
-		(at 50.8 93.98)
+		(at 50.8 81.915)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "effcdfc0-d973-442f-b29e-ff5a8e7e1aac")
 	)
 	(junction
-		(at 50.8 81.915)
+		(at 50.8 93.345)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f15a8a9c-2965-435f-83b5-ade89548fcf7")
-	)
-	(junction
-		(at 27.94 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f9e05962-706a-4d99-9149-1c7d7e8ea240")
 	)
 	(junction
 		(at 91.44 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fa473a79-a28d-43f9-aa4d-04ee8c1130e8")
+	)
+	(junction
+		(at 66.04 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fd861a89-f0a7-472d-81cb-7b23848ecc19")
 	)
 	(junction
 		(at 78.74 52.07)
@@ -5309,7 +5309,7 @@
 	)
 	(wire
 		(pts
-			(xy 24.765 81.915) (xy 38.1 81.915)
+			(xy 24.765 93.345) (xy 38.1 93.345)
 		)
 		(stroke
 			(width 0)
@@ -5379,7 +5379,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 81.915) (xy 63.5 81.915)
+			(xy 50.8 93.345) (xy 63.5 93.345)
 		)
 		(stroke
 			(width 0)
@@ -5469,7 +5469,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 81.915) (xy 50.8 81.915)
+			(xy 38.1 93.345) (xy 50.8 93.345)
 		)
 		(stroke
 			(width 0)
@@ -5489,7 +5489,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 81.915) (xy 101.6 81.915)
+			(xy 88.9 93.345) (xy 101.6 93.345)
 		)
 		(stroke
 			(width 0)
@@ -5506,6 +5506,16 @@
 			(type default)
 		)
 		(uuid "2f051ade-d545-483f-987c-87c54996fe65")
+	)
+	(wire
+		(pts
+			(xy 78.74 74.93) (xy 78.74 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "312d32c4-dd13-4a5b-8a5f-94b6f88f1060")
 	)
 	(wire
 		(pts
@@ -5546,6 +5556,16 @@
 			(type default)
 		)
 		(uuid "38fe1842-d67c-423c-a538-def6fc0e3c12")
+	)
+	(wire
+		(pts
+			(xy 91.44 74.93) (xy 91.44 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39048bd2-cb67-4a2b-80d4-c94fffc9c58d")
 	)
 	(wire
 		(pts
@@ -5709,7 +5729,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 93.98) (xy 101.6 93.98)
+			(xy 88.9 81.915) (xy 101.6 81.915)
 		)
 		(stroke
 			(width 0)
@@ -5749,6 +5769,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 74.93) (xy 66.04 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f96dfd8-a21f-4804-8308-c12931eff81d")
+	)
+	(wire
+		(pts
 			(xy 152.4 129.54) (xy 159.385 129.54)
 		)
 		(stroke
@@ -5759,7 +5789,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 93.98) (xy 63.5 93.98)
+			(xy 50.8 81.915) (xy 63.5 81.915)
 		)
 		(stroke
 			(width 0)
@@ -5789,7 +5819,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 93.98) (xy 50.8 93.98)
+			(xy 38.1 81.915) (xy 50.8 81.915)
 		)
 		(stroke
 			(width 0)
@@ -5839,16 +5869,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 74.93) (xy 66.04 86.995)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "681ef723-bbf6-48aa-adc3-8d697e54065e")
-	)
-	(wire
-		(pts
 			(xy 159.385 129.54) (xy 159.385 114.3)
 		)
 		(stroke
@@ -5889,7 +5909,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 81.915) (xy 76.2 81.915)
+			(xy 63.5 93.345) (xy 76.2 93.345)
 		)
 		(stroke
 			(width 0)
@@ -5906,16 +5926,6 @@
 			(type default)
 		)
 		(uuid "7b5e1f83-b7c4-4564-bdba-322a1d476f06")
-	)
-	(wire
-		(pts
-			(xy 78.74 74.93) (xy 78.74 86.995)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ca2e427-ffdb-4deb-9d02-f67590521b0b")
 	)
 	(wire
 		(pts
@@ -5959,7 +5969,7 @@
 	)
 	(wire
 		(pts
-			(xy 24.765 93.98) (xy 38.1 93.98)
+			(xy 24.765 81.915) (xy 38.1 81.915)
 		)
 		(stroke
 			(width 0)
@@ -6026,16 +6036,6 @@
 			(type default)
 		)
 		(uuid "895e80cd-5f60-4342-9034-725b55fa9371")
-	)
-	(wire
-		(pts
-			(xy 40.64 74.93) (xy 40.64 86.995)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8b312eb6-3200-408d-aaea-16431632bd85")
 	)
 	(wire
 		(pts
@@ -6149,6 +6149,16 @@
 	)
 	(wire
 		(pts
+			(xy 53.34 74.93) (xy 53.34 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "969262cd-09fa-4ed8-b68b-120fb6e05561")
+	)
+	(wire
+		(pts
 			(xy 159.385 180.975) (xy 158.75 180.975)
 		)
 		(stroke
@@ -6209,6 +6219,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 74.93) (xy 40.64 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f34fba3-edb1-4cdb-bcfb-03647d3ad297")
+	)
+	(wire
+		(pts
 			(xy 40.64 63.5) (xy 40.64 74.93)
 		)
 		(stroke
@@ -6229,7 +6249,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 93.98) (xy 76.2 93.98)
+			(xy 63.5 81.915) (xy 76.2 81.915)
 		)
 		(stroke
 			(width 0)
@@ -6319,7 +6339,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 93.98) (xy 88.9 93.98)
+			(xy 76.2 81.915) (xy 88.9 81.915)
 		)
 		(stroke
 			(width 0)
@@ -6386,16 +6406,6 @@
 			(type default)
 		)
 		(uuid "c6f36ebd-0282-4e09-9b37-98fc2e0fca53")
-	)
-	(wire
-		(pts
-			(xy 27.94 74.93) (xy 27.94 86.995)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c8e0da0e-ba2d-40f5-bab8-9eeaf448d926")
 	)
 	(wire
 		(pts
@@ -6489,16 +6499,6 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 74.93) (xy 53.34 86.995)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d4625ad2-a4c2-4cf9-aedd-d9ec45129e59")
-	)
-	(wire
-		(pts
 			(xy 78.74 35.56) (xy 78.74 40.64)
 		)
 		(stroke
@@ -6509,7 +6509,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 81.915) (xy 88.9 81.915)
+			(xy 76.2 93.345) (xy 88.9 93.345)
 		)
 		(stroke
 			(width 0)
@@ -6589,16 +6589,6 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 74.93) (xy 91.44 86.995)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7fc3269-8bef-49be-9c2c-8e6dc6dc2a57")
-	)
-	(wire
-		(pts
 			(xy 179.07 46.99) (xy 168.91 46.99)
 		)
 		(stroke
@@ -6656,6 +6646,16 @@
 			(type default)
 		)
 		(uuid "f13c62e5-0fe4-4a5e-913e-f3d0833c437e")
+	)
+	(wire
+		(pts
+			(xy 27.94 74.93) (xy 27.94 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3e0b799-ac30-4567-a408-01b44e18a7b8")
 	)
 	(wire
 		(pts
@@ -7663,7 +7663,7 @@
 			)
 		)
 	)
-	(global_label "row3"
+	(global_label "row4"
 		(shape input)
 		(at 159.385 180.975 0)
 		(fields_autoplaced yes)
@@ -7675,7 +7675,7 @@
 		)
 		(uuid "adf57b48-7af1-455d-8992-6250993ab487")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 166.766 180.975 0)
+			(at 166.8454 180.975 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7857,7 +7857,7 @@
 	)
 	(global_label "row4"
 		(shape input)
-		(at 24.765 93.98 180)
+		(at 24.765 93.345 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7867,7 +7867,7 @@
 		)
 		(uuid "cc9ed735-377b-4ee6-a958-d74856d20b0b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 17.3046 93.98 0)
+			(at 17.384 93.345 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7963,7 +7963,7 @@
 		)
 		(uuid "d6364459-dc43-4847-a7bc-da0856b265ab")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 17.384 81.915 0)
+			(at 17.3046 81.915 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8025,7 +8025,7 @@
 	)
 	(global_label "row3"
 		(shape input)
-		(at 128.27 57.15 180)
+		(at 128.27 54.61 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8035,7 +8035,7 @@
 		)
 		(uuid "e8829c01-f9aa-4a32-8b52-52d3c0cbe27e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 120.889 57.15 0)
+			(at 120.8096 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8097,7 +8097,7 @@
 	)
 	(global_label "row4"
 		(shape input)
-		(at 128.27 54.61 180)
+		(at 128.27 57.15 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8107,7 +8107,7 @@
 		)
 		(uuid "f0a111ce-a10d-46c3-b2a2-e4c722099bf5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 120.8096 54.61 0)
+			(at 120.889 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8506,7 +8506,7 @@
 	)
 	(symbol
 		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
-		(at 101.6 90.17 90)
+		(at 101.6 78.105 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8516,7 +8516,7 @@
 		(dnp no)
 		(uuid "0c24afc0-c59e-41b7-a0e5-d4bb7432f2dd")
 		(property "Reference" "D31"
-			(at 98.425 93.345 0)
+			(at 98.425 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8527,7 +8527,7 @@
 			)
 		)
 		(property "Value" "1N4148_SMD"
-			(at 104.14 91.7575 90)
+			(at 104.14 79.6925 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8539,7 +8539,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:D_SOD-123_handsolder_dual"
-			(at 106.68 90.17 0)
+			(at 106.68 78.105 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8550,7 +8550,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 90.17 0)
+			(at 101.6 78.105 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8561,7 +8561,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 101.6 90.17 0)
+			(at 101.6 78.105 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9067,7 +9067,7 @@
 	)
 	(symbol
 		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
-		(at 76.2 90.17 90)
+		(at 76.2 78.105 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9077,7 +9077,7 @@
 		(dnp no)
 		(uuid "1ba757ed-8cee-4ac4-a49e-fe024595a780")
 		(property "Reference" "D29"
-			(at 73.025 93.345 0)
+			(at 73.025 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9088,7 +9088,7 @@
 			)
 		)
 		(property "Value" "1N4148_SMD"
-			(at 78.74 91.7575 90)
+			(at 78.74 79.6925 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9100,7 +9100,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:D_SOD-123_handsolder_dual"
-			(at 81.28 90.17 0)
+			(at 81.28 78.105 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9111,7 +9111,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 90.17 0)
+			(at 76.2 78.105 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9122,7 +9122,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 76.2 90.17 0)
+			(at 76.2 78.105 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9262,7 +9262,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 58.42 86.995 0)
+		(at 58.42 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9272,7 +9272,7 @@
 		(dnp no)
 		(uuid "1c2419f9-d094-4703-9270-70f5ce65488e")
 		(property "Reference" "K28"
-			(at 53.975 89.535 0)
+			(at 53.975 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9283,7 +9283,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 58.42 81.28 0)
+			(at 58.42 69.215 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9294,7 +9294,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:SW_Hotswap_KLP12_GLP3.0_MX_Plated_1.00u_Dualside"
-			(at 58.42 81.915 0)
+			(at 58.42 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9305,7 +9305,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 81.915 0)
+			(at 58.42 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9316,7 +9316,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 58.42 86.995 0)
+			(at 58.42 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10443,7 +10443,7 @@
 	)
 	(symbol
 		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
-		(at 63.5 78.105 90)
+		(at 63.5 89.535 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10453,7 +10453,7 @@
 		(dnp no)
 		(uuid "366b0cc6-2712-4b1b-a907-f5ed4f900153")
 		(property "Reference" "D12"
-			(at 60.325 81.28 0)
+			(at 60.325 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10464,7 +10464,7 @@
 			)
 		)
 		(property "Value" "1N4148_SMD"
-			(at 66.04 79.6925 90)
+			(at 66.04 91.1225 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10476,7 +10476,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:D_SOD-123_handsolder_dual"
-			(at 68.58 78.105 0)
+			(at 68.58 89.535 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10487,7 +10487,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 78.105 0)
+			(at 63.5 89.535 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10498,7 +10498,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 63.5 78.105 0)
+			(at 63.5 89.535 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10775,8 +10775,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Socket")
-		(at 233.68 31.75 0)
-		(mirror x)
+		(at 233.68 29.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10786,7 +10785,7 @@
 		(dnp no)
 		(uuid "3ae089ba-3621-4891-9596-8b6cc549a7c6")
 		(property "Reference" "J7"
-			(at 236.22 24.13 0)
+			(at 236.22 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10796,7 +10795,7 @@
 			)
 		)
 		(property "Value" "2.54"
-			(at 236.22 26.67 0)
+			(at 236.22 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10805,8 +10804,8 @@
 				)
 			)
 		)
-		(property "Footprint" "DreaM117er-keebLibrary:PinHeader_1x02_P2.54mm_Vertical_Clear"
-			(at 233.68 31.75 0)
+		(property "Footprint" "DreaM117er-keebLibrary:PinHeader_1x02_P2.54mm_Vertical_for_BAT"
+			(at 233.68 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10817,7 +10816,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 31.75 0)
+			(at 233.68 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10828,7 +10827,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 233.68 31.75 0)
+			(at 233.68 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10855,7 +10854,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 33.02 86.995 0)
+		(at 33.02 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10865,7 +10864,7 @@
 		(dnp no)
 		(uuid "3b639d16-a279-406c-8a43-4a39777ba021")
 		(property "Reference" "K26"
-			(at 28.575 89.535 0)
+			(at 28.575 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10876,7 +10875,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 33.02 81.28 0)
+			(at 33.02 69.215 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10887,7 +10886,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:SW_Hotswap_KLP12_GLP3.0_MX_Plated_1.00u_Dualside"
-			(at 33.02 81.915 0)
+			(at 33.02 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10898,7 +10897,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 81.915 0)
+			(at 33.02 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10909,7 +10908,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 33.02 86.995 0)
+			(at 33.02 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11587,7 +11586,7 @@
 	)
 	(symbol
 		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
-		(at 101.6 78.105 90)
+		(at 101.6 89.535 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11597,7 +11596,7 @@
 		(dnp no)
 		(uuid "4a3a7777-013c-4733-b8a8-476736c89427")
 		(property "Reference" "D24"
-			(at 98.425 81.28 0)
+			(at 98.425 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11608,7 +11607,7 @@
 			)
 		)
 		(property "Value" "1N4148_SMD"
-			(at 104.14 79.6925 90)
+			(at 104.14 91.1225 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11620,7 +11619,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:D_SOD-123_handsolder_dual"
-			(at 106.68 78.105 0)
+			(at 106.68 89.535 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11631,7 +11630,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 78.105 0)
+			(at 101.6 89.535 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11642,7 +11641,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 101.6 78.105 0)
+			(at 101.6 89.535 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11917,7 +11916,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 83.82 74.93 0)
+		(at 83.82 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11927,7 +11926,7 @@
 		(dnp no)
 		(uuid "528f3d96-731f-4310-9229-4fd07a78b204")
 		(property "Reference" "K20"
-			(at 79.375 77.47 0)
+			(at 79.375 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11938,7 +11937,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 83.82 69.215 0)
+			(at 83.82 80.645 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11949,7 +11948,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:SW_Hotswap_KLP12_GLP3.0_MX_Plated_1.00u_Dualside"
-			(at 83.82 69.85 0)
+			(at 83.82 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11960,7 +11959,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 69.85 0)
+			(at 83.82 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11971,7 +11970,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 83.82 74.93 0)
+			(at 83.82 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12077,7 +12076,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 83.82 86.995 0)
+		(at 83.82 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12087,7 +12086,7 @@
 		(dnp no)
 		(uuid "581753c1-722e-46c4-ad49-054b314ec147")
 		(property "Reference" "K30"
-			(at 79.375 89.535 0)
+			(at 79.375 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12098,7 +12097,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 83.82 81.28 0)
+			(at 83.82 69.215 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12109,7 +12108,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:SW_Hotswap_KLP12_GLP3.0_MX_Plated_1.00u_Dualside"
-			(at 83.82 81.915 0)
+			(at 83.82 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12120,7 +12119,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 81.915 0)
+			(at 83.82 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12131,7 +12130,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 83.82 86.995 0)
+			(at 83.82 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12802,7 +12801,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 45.72 74.93 0)
+		(at 45.72 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12812,7 +12811,7 @@
 		(dnp no)
 		(uuid "70f3d88e-9a4c-4da1-bc9b-93f053668f62")
 		(property "Reference" "K8"
-			(at 41.275 77.47 0)
+			(at 41.275 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12823,7 +12822,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 45.72 69.215 0)
+			(at 45.72 80.645 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12834,7 +12833,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:SW_Hotswap_KLP12_GLP3.0_MX_Plated_1.00u_Dualside"
-			(at 45.72 69.85 0)
+			(at 45.72 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12845,7 +12844,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 69.85 0)
+			(at 45.72 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12856,7 +12855,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 45.72 74.93 0)
+			(at 45.72 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13352,7 +13351,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 45.72 86.995 0)
+		(at 45.72 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13362,7 +13361,7 @@
 		(dnp no)
 		(uuid "7edae905-d225-4532-bbba-e4d1b99b940f")
 		(property "Reference" "K27"
-			(at 41.275 89.535 0)
+			(at 41.275 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13373,7 +13372,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 45.72 81.28 0)
+			(at 45.72 69.215 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13384,7 +13383,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:SW_Hotswap_KLP12_GLP3.0_MX_Plated_1.00u_Dualside"
-			(at 45.72 81.915 0)
+			(at 45.72 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13395,7 +13394,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 81.915 0)
+			(at 45.72 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13406,7 +13405,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 45.72 86.995 0)
+			(at 45.72 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14139,7 +14138,7 @@
 	)
 	(symbol
 		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
-		(at 76.2 78.105 90)
+		(at 76.2 89.535 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14149,7 +14148,7 @@
 		(dnp no)
 		(uuid "909e9955-93b6-48e2-8948-06cf8c0fda87")
 		(property "Reference" "D16"
-			(at 73.025 81.28 0)
+			(at 73.025 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14160,7 +14159,7 @@
 			)
 		)
 		(property "Value" "1N4148_SMD"
-			(at 78.74 79.6925 90)
+			(at 78.74 91.1225 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14172,7 +14171,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:D_SOD-123_handsolder_dual"
-			(at 81.28 78.105 0)
+			(at 81.28 89.535 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14183,7 +14182,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 78.105 0)
+			(at 76.2 89.535 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14194,7 +14193,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 76.2 78.105 0)
+			(at 76.2 89.535 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14377,7 +14376,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 33.02 74.93 0)
+		(at 33.02 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14387,7 +14386,7 @@
 		(dnp no)
 		(uuid "933a3eba-334e-42cc-913b-ab2812a9584b")
 		(property "Reference" "K4"
-			(at 28.575 77.47 0)
+			(at 28.575 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14398,7 +14397,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 33.02 69.215 0)
+			(at 33.02 80.645 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14409,7 +14408,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:SW_Hotswap_KLP12_GLP3.0_MX_Plated_1.00u_Dualside"
-			(at 33.02 69.85 0)
+			(at 33.02 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14420,7 +14419,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 69.85 0)
+			(at 33.02 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14431,7 +14430,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 33.02 74.93 0)
+			(at 33.02 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14614,7 +14613,7 @@
 	)
 	(symbol
 		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
-		(at 63.5 90.17 90)
+		(at 63.5 78.105 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14624,7 +14623,7 @@
 		(dnp no)
 		(uuid "9b9b798b-9de5-4910-8f20-ef443e0646da")
 		(property "Reference" "D28"
-			(at 60.325 93.345 0)
+			(at 60.325 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14635,7 +14634,7 @@
 			)
 		)
 		(property "Value" "1N4148_SMD"
-			(at 66.04 91.7575 90)
+			(at 66.04 79.6925 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14647,7 +14646,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:D_SOD-123_handsolder_dual"
-			(at 68.58 90.17 0)
+			(at 68.58 78.105 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14658,7 +14657,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 90.17 0)
+			(at 63.5 78.105 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14669,7 +14668,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 63.5 90.17 0)
+			(at 63.5 78.105 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14770,7 +14769,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 71.12 74.93 0)
+		(at 71.12 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14780,7 +14779,7 @@
 		(dnp no)
 		(uuid "9e06b1af-2e9a-4ee0-bddc-db268f79dc32")
 		(property "Reference" "K16"
-			(at 66.675 77.47 0)
+			(at 66.675 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14791,7 +14790,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 71.12 69.215 0)
+			(at 71.12 80.645 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14802,7 +14801,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:SW_Hotswap_KLP12_GLP3.0_MX_Plated_1.00u_Dualside"
-			(at 71.12 69.85 0)
+			(at 71.12 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14813,7 +14812,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 69.85 0)
+			(at 71.12 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14824,7 +14823,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 71.12 74.93 0)
+			(at 71.12 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15486,7 +15485,7 @@
 	)
 	(symbol
 		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
-		(at 88.9 90.17 90)
+		(at 88.9 78.105 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15496,7 +15495,7 @@
 		(dnp no)
 		(uuid "accfe188-3b86-4098-b8ba-eff8fb7827c4")
 		(property "Reference" "D30"
-			(at 85.725 93.345 0)
+			(at 85.725 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15507,7 +15506,7 @@
 			)
 		)
 		(property "Value" "1N4148_SMD"
-			(at 91.44 91.7575 90)
+			(at 91.44 79.6925 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15519,7 +15518,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:D_SOD-123_handsolder_dual"
-			(at 93.98 90.17 0)
+			(at 93.98 78.105 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15530,7 +15529,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 90.17 0)
+			(at 88.9 78.105 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15541,7 +15540,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 88.9 90.17 0)
+			(at 88.9 78.105 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15567,7 +15566,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 96.52 86.995 0)
+		(at 96.52 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15577,7 +15576,7 @@
 		(dnp no)
 		(uuid "b1c162ba-ecc6-4a34-9dae-2eeefa4cc69b")
 		(property "Reference" "K31"
-			(at 92.075 89.535 0)
+			(at 92.075 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15588,7 +15587,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 96.52 81.28 0)
+			(at 96.52 69.215 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15599,7 +15598,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:SW_Hotswap_KLP12_GLP3.0_MX_Plated_1.00u_Dualside"
-			(at 96.52 81.915 0)
+			(at 96.52 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15610,7 +15609,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 81.915 0)
+			(at 96.52 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15621,7 +15620,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 96.52 86.995 0)
+			(at 96.52 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15727,7 +15726,7 @@
 	)
 	(symbol
 		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
-		(at 50.8 90.17 90)
+		(at 50.8 78.105 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15737,7 +15736,7 @@
 		(dnp no)
 		(uuid "b45e85f8-6d91-4976-9c7b-6ab06c91b787")
 		(property "Reference" "D27"
-			(at 47.625 93.345 0)
+			(at 47.625 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15748,7 +15747,7 @@
 			)
 		)
 		(property "Value" "1N4148_SMD"
-			(at 53.34 91.7575 90)
+			(at 53.34 79.6925 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15760,7 +15759,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:D_SOD-123_handsolder_dual"
-			(at 55.88 90.17 0)
+			(at 55.88 78.105 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15771,7 +15770,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 90.17 0)
+			(at 50.8 78.105 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15782,7 +15781,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 50.8 90.17 0)
+			(at 50.8 78.105 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15969,7 +15968,7 @@
 	)
 	(symbol
 		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
-		(at 38.1 78.105 90)
+		(at 38.1 89.535 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15979,7 +15978,7 @@
 		(dnp no)
 		(uuid "b745788b-13c0-4c9f-921a-5b87ebea7125")
 		(property "Reference" "D4"
-			(at 34.925 81.28 0)
+			(at 34.925 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15990,7 +15989,7 @@
 			)
 		)
 		(property "Value" "1N4148_SMD"
-			(at 40.64 79.6925 90)
+			(at 40.64 91.1225 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16002,7 +16001,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:D_SOD-123_handsolder_dual"
-			(at 43.18 78.105 0)
+			(at 43.18 89.535 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16013,7 +16012,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 78.105 0)
+			(at 38.1 89.535 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16024,7 +16023,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 38.1 78.105 0)
+			(at 38.1 89.535 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16441,7 +16440,7 @@
 	)
 	(symbol
 		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
-		(at 88.9 78.105 90)
+		(at 88.9 89.535 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16451,7 +16450,7 @@
 		(dnp no)
 		(uuid "be644689-6939-4bef-8b5b-59d3fad5dc26")
 		(property "Reference" "D20"
-			(at 85.725 81.28 0)
+			(at 85.725 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16462,7 +16461,7 @@
 			)
 		)
 		(property "Value" "1N4148_SMD"
-			(at 91.44 79.6925 90)
+			(at 91.44 91.1225 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16474,7 +16473,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:D_SOD-123_handsolder_dual"
-			(at 93.98 78.105 0)
+			(at 93.98 89.535 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16485,7 +16484,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 78.105 0)
+			(at 88.9 89.535 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16496,7 +16495,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 88.9 78.105 0)
+			(at 88.9 89.535 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16680,7 +16679,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 96.52 74.93 0)
+		(at 96.52 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16690,7 +16689,7 @@
 		(dnp no)
 		(uuid "c12f6ada-99c3-46e0-8d1c-fbe977fab1c0")
 		(property "Reference" "K24"
-			(at 92.075 77.47 0)
+			(at 92.075 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16701,7 +16700,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 96.52 69.215 0)
+			(at 96.52 80.645 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16712,7 +16711,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:SW_Hotswap_KLP12_GLP3.0_MX_Plated_1.00u_Dualside"
-			(at 96.52 69.85 0)
+			(at 96.52 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16723,7 +16722,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 69.85 0)
+			(at 96.52 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16734,7 +16733,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 96.52 74.93 0)
+			(at 96.52 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16760,7 +16759,7 @@
 	)
 	(symbol
 		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
-		(at 50.8 78.105 90)
+		(at 50.8 89.535 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16770,7 +16769,7 @@
 		(dnp no)
 		(uuid "c2cc604b-bae4-4f99-9cd0-cb4e2849dc75")
 		(property "Reference" "D8"
-			(at 47.625 81.28 0)
+			(at 47.625 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16781,7 +16780,7 @@
 			)
 		)
 		(property "Value" "1N4148_SMD"
-			(at 53.34 79.6925 90)
+			(at 53.34 91.1225 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16793,7 +16792,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:D_SOD-123_handsolder_dual"
-			(at 55.88 78.105 0)
+			(at 55.88 89.535 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16804,7 +16803,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 78.105 0)
+			(at 50.8 89.535 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16815,7 +16814,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 50.8 78.105 0)
+			(at 50.8 89.535 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17079,7 +17078,7 @@
 	)
 	(symbol
 		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
-		(at 38.1 90.17 90)
+		(at 38.1 78.105 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17089,7 +17088,7 @@
 		(dnp no)
 		(uuid "cdd92143-66bd-4c89-9f89-491ac68239a3")
 		(property "Reference" "D26"
-			(at 34.925 93.345 0)
+			(at 34.925 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17100,7 +17099,7 @@
 			)
 		)
 		(property "Value" "1N4148_SMD"
-			(at 40.64 91.7575 90)
+			(at 40.64 79.6925 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17112,7 +17111,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:D_SOD-123_handsolder_dual"
-			(at 43.18 90.17 0)
+			(at 43.18 78.105 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17123,7 +17122,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 90.17 0)
+			(at 38.1 78.105 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17134,7 +17133,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 38.1 90.17 0)
+			(at 38.1 78.105 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18184,7 +18183,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 58.42 74.93 0)
+		(at 58.42 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18194,7 +18193,7 @@
 		(dnp no)
 		(uuid "e7b8a748-2a2d-4706-9f3b-2ebb43911ecf")
 		(property "Reference" "K12"
-			(at 53.975 77.47 0)
+			(at 53.975 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18205,7 +18204,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 58.42 69.215 0)
+			(at 58.42 80.645 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18216,7 +18215,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:SW_Hotswap_KLP12_GLP3.0_MX_Plated_1.00u_Dualside"
-			(at 58.42 69.85 0)
+			(at 58.42 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18227,7 +18226,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 69.85 0)
+			(at 58.42 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18238,7 +18237,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 58.42 74.93 0)
+			(at 58.42 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18421,7 +18420,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 71.12 86.995 0)
+		(at 71.12 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18431,7 +18430,7 @@
 		(dnp no)
 		(uuid "f96d2235-fd5c-4df7-b686-63a0e11b0837")
 		(property "Reference" "K29"
-			(at 66.675 89.535 0)
+			(at 66.675 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18442,7 +18441,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 71.12 81.28 0)
+			(at 71.12 69.215 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18453,7 +18452,7 @@
 			)
 		)
 		(property "Footprint" "DreaM117er-keebLibrary:SW_Hotswap_KLP12_GLP3.0_MX_Plated_1.00u_Dualside"
-			(at 71.12 81.915 0)
+			(at 71.12 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18464,7 +18463,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 81.915 0)
+			(at 71.12 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18475,7 +18474,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 71.12 86.995 0)
+			(at 71.12 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

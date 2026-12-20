@@ -6483,7 +6483,7 @@
 			)
 		)
 	)
-	(global_label "row1"
+	(global_label "row2"
 		(shape input)
 		(at 26.035 52.07 180)
 		(fields_autoplaced yes)
@@ -6495,7 +6495,7 @@
 		)
 		(uuid "06bbe568-91f9-4a83-b4ce-bcea5810f13d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 18.654 52.07 0)
+			(at 18.5746 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7131,7 +7131,7 @@
 			)
 		)
 	)
-	(global_label "row2"
+	(global_label "row3"
 		(shape input)
 		(at 26.035 63.5 180)
 		(fields_autoplaced yes)
@@ -7143,7 +7143,7 @@
 		)
 		(uuid "7db37c34-93fd-41ca-b5cb-880211d2a23d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 18.654 63.5 0)
+			(at 18.5746 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7227,7 +7227,7 @@
 			)
 		)
 	)
-	(global_label "row0"
+	(global_label "row1"
 		(shape input)
 		(at 26.035 40.64 180)
 		(fields_autoplaced yes)
@@ -7239,7 +7239,7 @@
 		)
 		(uuid "91f3b79a-fd3e-432a-9fb4-be74cd1cbc20")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 18.654 40.64 0)
+			(at 18.5746 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7347,7 +7347,7 @@
 			)
 		)
 	)
-	(global_label "row3"
+	(global_label "row4"
 		(shape input)
 		(at 159.385 180.975 0)
 		(fields_autoplaced yes)
@@ -7359,7 +7359,7 @@
 		)
 		(uuid "adf57b48-7af1-455d-8992-6250993ab487")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 166.766 180.975 0)
+			(at 166.8454 180.975 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7611,7 +7611,7 @@
 			)
 		)
 	)
-	(global_label "row3"
+	(global_label "row4"
 		(shape input)
 		(at 26.035 74.93 180)
 		(fields_autoplaced yes)
@@ -7623,7 +7623,7 @@
 		)
 		(uuid "d6364459-dc43-4847-a7bc-da0856b265ab")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 18.654 74.93 0)
+			(at 18.5746 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7685,7 +7685,7 @@
 	)
 	(global_label "row3"
 		(shape input)
-		(at 128.27 57.15 180)
+		(at 128.27 54.61 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7695,7 +7695,7 @@
 		)
 		(uuid "e8829c01-f9aa-4a32-8b52-52d3c0cbe27e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 120.889 57.15 0)
+			(at 120.8096 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7757,7 +7757,7 @@
 	)
 	(global_label "row4"
 		(shape input)
-		(at 128.27 54.61 180)
+		(at 128.27 57.15 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7767,7 +7767,7 @@
 		)
 		(uuid "f0a111ce-a10d-46c3-b2a2-e4c722099bf5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 120.8096 54.61 0)
+			(at 120.889 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10118,8 +10118,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Socket")
-		(at 233.68 31.75 0)
-		(mirror x)
+		(at 233.68 29.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10129,7 +10128,7 @@
 		(dnp no)
 		(uuid "3ae089ba-3621-4891-9596-8b6cc549a7c6")
 		(property "Reference" "J7"
-			(at 236.22 24.13 0)
+			(at 236.22 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10139,7 +10138,7 @@
 			)
 		)
 		(property "Value" "2.54"
-			(at 236.22 26.67 0)
+			(at 236.22 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10148,8 +10147,8 @@
 				)
 			)
 		)
-		(property "Footprint" "DreaM117er-keebLibrary:PinHeader_1x02_P2.54mm_Vertical_Clear"
-			(at 233.68 31.75 0)
+		(property "Footprint" "DreaM117er-keebLibrary:PinHeader_1x02_P2.54mm_Vertical_for_BAT"
+			(at 233.68 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10160,7 +10159,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 31.75 0)
+			(at 233.68 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10171,7 +10170,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 233.68 31.75 0)
+			(at 233.68 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
